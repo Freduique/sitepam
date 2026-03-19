@@ -1,0 +1,86 @@
+body{
+    background-color: rgb(255, 218, 55);
+}
+.dvgros{
+    display: flex;
+    justify-content: center;
+}
+.dvmoyen{
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0.5px 0.5px 0.5px 0.7px rgb(158, 158, 158);
+    opacity: 0.8;
+    margin-left: 10px;
+    margin-right: 10px;
+    position: fixed;
+    top: 25%;
+}
+.dvpetit{
+    display: grid;
+    justify-content: center;
+    margin-top: 10px;
+}
+.dvinp1{
+    width: 290px;
+    background-color: aqua;
+}
+.inp1{
+    width: 100%;
+    height: 30px;
+    margin-top: 10px;
+    border-width: 0px;
+    box-shadow: 0.5px 0.5px 0.5px 0.7px rgb(158, 158, 158);
+    border-radius: 2px;
+    background-color: rgb(255, 244, 194);
+}
+.inp1::placeholder{
+    font-size: 17px;
+    padding-left: 3px;
+}
+.dvpetit2{
+    display: grid;
+    justify-content: center;
+    margin-top: 5px;
+    width: 290px;
+    background-color: aqua;
+}
+.sp1{
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sp2{
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(50, 179, 253) ;
+
+}
+.sp1:hover,.sp2:hover{
+    cursor: pointer;
+    color: rgb(14, 105, 180);
+}
+.dvtx2{
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn1{
+    width: 205px;
+    font-size: 12px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    background-color: rgb(255, 194, 27);
+    border-radius: 3px;
+    border-style: none;
+}
+.btn1:hover{
+    cursor: pointer;
+    box-shadow: 0.5px 0.5px 0.5px 0.7px rgb(158, 158, 158);
+}
+.dvtx2{
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+}
+
+

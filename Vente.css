@@ -1,0 +1,346 @@
+body{
+    background-color: rgb(241, 229, 58);
+}
+.Backgroun{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.dvbac{
+    height: 400px;
+}
+.dvantet{
+    width: 120px;
+    margin-right: 2px;
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+}
+.dvlogo{
+    position: absolute;
+    z-index: 100;
+    left: 10px;
+    top: 3px;
+}
+.dvantet1{
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+}
+.dvantet2{
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+}
+.sp1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.sp1:hover{
+    cursor: pointer;
+    color: rgb(99, 67, 0);
+    border-bottom: solid;
+}
+.imglogo{
+    width: 25px;
+    height: 25px;
+    border-radius: 8px;
+    margin-right: 5px;
+    margin-top: 10px;
+}
+.antet{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 100;
+    height: 17px;
+}
+.flxantet{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.dvtext{
+    position: relative;
+    width: 90%;
+    top: 100px;
+    left: 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tx1{
+    font-size: 40px;
+    color: white;
+    width: 250px;
+}
+.sp2{
+    font-size: 60px;
+    font-weight: bold;
+    color: rgb(36, 255, 208);
+    text-shadow: 2px 2px rgb(26, 131, 108);
+}
+.tx2{
+    width: 450px;
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.897);
+    margin-left: 20px;
+}
+.dvproduit{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    margin-top: -10px;
+}
+.dvgros{
+    width: 100%;
+}
+.dvimgproduit{
+    width: 100%;
+    height: 147px;
+    border-radius: 5px;
+}
+.imgproduit{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.imgproduit:hover{
+    cursor: pointer;
+}
+.dvnomproduit{
+    font-size: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+    width: 50%;
+}
+.dvtypeproduit{
+    font-size: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 50%;
+}
+.flxnom{
+    display: flex;
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+.dvprixproduit{
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 50%;
+}
+.dvAdd{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: rgb(255, 194, 27);
+    width: 65px;
+    padding-left: 25%;
+    padding-right: 25%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 5px;
+}
+.dvAdd:hover{
+    cursor: pointer;
+    background-color: rgb(223, 169, 23);
+    color: rgb(44, 44, 44);
+    box-shadow: 0.7px 0.7px 0.7px 0.7px rgb(158, 158, 158);
+
+}
+.santre{
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+.dvtout{
+    background-color: white;
+    width: 160px;
+    border-radius: 5px;
+    height: 240px;
+    box-shadow: 0.9px 0.9px 0.9px 0.9px rgb(158, 158, 158);
+}
+.dvtite{
+    margin-left: 10px;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    
+}
+.sp3{
+    border-bottom: solid;
+    border-color:  rgb(255, 153, 36);
+    font-size: 20px;
+}
+.gridproduit{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 10px;
+    margin-left: 10px;
+}
+.dvtxanba{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: rgb(18, 87, 72);
+}
+.imglogofin{
+    width: 20px;
+    margin-right: 10px;
+}
+.dvtel{
+    font-size: 13px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.dvapel{
+    font-size: 13px;
+    font-family:'Times New Roman', Times, serif;
+}
+.dvadresse{
+    font-size: 13px;
+    font-family:'Times New Roman', Times, serif;
+}
+.dvemail{
+    font-size: 13px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(63, 123, 253);
+}
+.dvtx{
+    display: grid;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.flxfin{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.dvfin{
+    display: grid;
+    justify-content: center;
+    margin-top: 50px;
+}
+.flxanba{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 5px;
+}
+
+@media (max-width:910px){
+    .gridproduit{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        column-gap: 5px;
+        margin-left: 5px;
+    }
+    .dvtout{
+        width: 130px;
+    }
+    .dvtext{
+        margin-left: 13px;
+    }
+    .tx1{
+        font-size: 30px;
+    }
+
+}
+@media (max-width:810px){
+    .gridproduit{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        column-gap: 5px;
+        margin-left: 5px;
+    }
+    .dvtout{
+        width: 130px;
+    }
+    .dvtext{
+        display: grid;
+        justify-content: center;
+        margin-left: 13px;
+    }
+    .dvtext{
+        display: block;
+    }
+    .tx1{
+        font-size: 30px;
+    }
+    .tx2{
+        margin-left: 5px;
+        margin-top: 50px;
+    }
+}
+@media (max-width:600px){
+    .gridproduit{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 5px;
+        margin-left: 5px;
+    }
+    .dvtout{
+        width: 130px;
+    }
+    .dvtext{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 13px;
+    }
+    .tx2{
+        display: none;
+    }
+    .tx1{
+        font-size: 30px;
+    }
+    .flxanba{
+        display: grid;
+        grid-template-columns: 1fr;
+        column-gap: 5px;
+    }
+
+}
+@media (max-width:350px){
+    .gridproduit{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 5px;
+        margin-left: 5px;
+    }
+    .dvtout{
+        width: 130px;
+    }
+    .dvtext{
+        margin-left: 13px;
+    }
+    .tx2{
+        display: none;
+    }
+    .sp2{
+        font-size: 50px;
+    }
+    .tx1{
+        font-size: 30px;
+    }
+    .flxanba{
+        display: grid;
+        grid-template-columns: 1fr;
+        column-gap: 5px;
+    }
+    .dvfin{
+        margin-top: 30px;
+    }
+
+    .dvantet2{
+        display: none;
+    }
+}
